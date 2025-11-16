@@ -1,0 +1,17 @@
+numbers = [2, 7, 11, 15]
+target = 9
+
+def sum_3_numbers(n, target):
+    left = 0
+    right = len(n)-1
+    while left < right:
+        total_sum = n[left]+n[right]
+        if total_sum == target:
+            return [n[left], n[right]]
+        elif total_sum < target:
+            left+=1 
+        else:
+            right-=1 
+
+print(sum_3_numbers(numbers,9))
+        
