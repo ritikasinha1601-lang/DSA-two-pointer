@@ -1,0 +1,25 @@
+# input
+nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+# output
+k = 5
+
+
+def remove_duplicates(nums):
+    if len(nums)>1:
+        left = 0
+        right = 1
+        counter = 1 
+        unique_list = []
+        unique_list.append(nums[left])
+        while right < len(nums):
+            if nums[left] != nums[right]:
+                left = right
+                counter +=1 
+                
+                unique_list.append(nums[left])
+            right+=1
+                
+    return counter , unique_list
+                
+print(remove_duplicates(nums))             
+            
